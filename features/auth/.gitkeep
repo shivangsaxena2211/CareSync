@@ -1,0 +1,2 @@
+# Feature modules — domain-specific logic and UI composition
+# Each feature owns its screens-adjacent components, hooks, and schemas.
